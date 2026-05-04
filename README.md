@@ -58,8 +58,3 @@ Best Friend,8888888888
 
 - Microphone input may require **PyAudio**. Installation differs per OS.
 - This project targets Windows shortcuts for system shutdown/restart.
-
-## License
-
-MIT
-
