@@ -1,0 +1,5 @@
+﻿# Deprecated / unused.
+#
+# Use:
+#   - resources/contacts.example.csv (committed example)
+#   - resources/contacts.csv (your real contacts; ignored by git)

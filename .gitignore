@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env files
+.env
+.env.*
+
+# --- Privacy / Local-only data ---
+# Put your real contacts here; keep example file committed instead.
+resources/contacts.csv
+
+# If you generate logs/dbs locally
+*.log
+
